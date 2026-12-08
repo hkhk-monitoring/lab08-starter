@@ -17,3 +17,7 @@ Kirjuta vastused `_vastus_` asemele, ühe-kahe lausega. Compose'i projekt, Alloy
 **Kas Alloy küsib logisid masinatelt või saadavad masinad need ise? Kes alustab ühendust?**
 
 > _vastus_
+
+**Mitu ebaõnnestunud katset näitab fail `logid/n8-arv.txt` kummagi masina kohta ja mitu neist tehti sinu kasutajanimega?**
+
+> _vastus_
